@@ -4,6 +4,8 @@
 |---|---|
 | `test_cifar10.m` | Prova di tempi e accuratezza su CIFAR-10 (MLP e CNN) |
 | `test_infrared.m` | Prova di regressione logistica, MLP e CNN su InfraredSolarModules |
+| `prepara_dati.m` | Funzione che scarica, pulisce e divide i dati; separa il test set |
+| `cross_validation_infrared.m` | Scelta di λ, strati e ampiezza con 5-fold cross validation sul problema binario; richiede `prepara_dati.m` |
 
 Gli script richiedono MATLAB con il Deep Learning Toolbox e scaricano da soli i dati.
 
