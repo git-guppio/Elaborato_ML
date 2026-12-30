@@ -1,0 +1,67 @@
+# Ambiente virtuale
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Segreti
+.env
+
+# File temporanei
+~$*
+*.asv
+Thumbs.db
+desktop.ini
+
+# Dataset scaricati
+/Elaborato/dati/
+
+# File ausiliari LaTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Materiale preesistente (escluso file per file: i nuovi file nelle stesse cartelle vengono tracciati)
+/Codici Matlab/cross_validation_least_sqares.m
+/Codici Matlab/data.mat
+/Codici Matlab/image_classification/mln.m
+/Codici Matlab/image_classification/processImagesMNIST.m
+/Codici Matlab/least_squares.m
+/Codici Matlab/logistic_regression.m
+/Codici Matlab/run_kmeans.m
+/MatLab/
+/Figure.excalidraw
+/Figure.pptx
+/Machine Learning.code-workspace
+/Richiami_MachineLearnign.pdf
+/Slide/laboratorio_machine_learning.pdf
+/Slide/machine_learning.pdf
+/Trascrizioni/2026-06-12_09-16_trascrizione_01.txt
+/Trascrizioni/2026-06-12_14-13_trascrizione_02.txt
+/Trascrizioni/2026-06-19_09-12_trascrizione_03.txt
+/Trascrizioni/2026-06-20_09-03_trascrizione_04.txt
+/Trascrizioni/2026-07-03_09-18_trascrizione_05.txt
+/Trascrizioni/2026-07-03_14-12_trascrizione_06.txt
+/Trascrizioni/2026-10-09_09-05_trascrizione_07.txt
+/Trascrizioni/2026-10-10_09-02_trascrizione_08.txt
+/Trascrizioni/Lezioni.txt
+/Trascrizioni/Markdown/2026-06-12_09-16_trascrizione_01_Short.md
+/Trascrizioni/Markdown/2026-06-12_14-13_trascrizione_02_Short.md
+/Trascrizioni/Markdown/2026-06-19_09-12_trascrizione_03_Short.md
+/Trascrizioni/Markdown/2026-06-20_09-03_trascrizione_04_Short.md
+/Trascrizioni/Markdown/2026-07-03_09-18_trascrizione_05_Short.md
+/Trascrizioni/Markdown/2026-07-03_14-12_trascrizione_06_Short.md
+/Trascrizioni/Markdown/2026-10-09_09-05_trascrizione_07_Short.md
+/Trascrizioni/Markdown/2026-10-10_09-02_trascrizione_08_Short.md
+/Trascrizioni/Markdown/Trascrizioni_markdown.zip
+/Trascrizioni/Markdown rev.2/
+/Trascrizioni/Trascrizioni_raw.zip
+/progetto.pdf

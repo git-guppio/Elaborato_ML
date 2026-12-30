@@ -1,0 +1,59 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[italian]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+% Grafici generati dal codice Python
+\graphicspath{{../risultati/}}
+
+% Segnaposto per le parti da completare
+\newcommand{\dafare}[1]{\textcolor{red}{[Da completare: #1]}}
+
+\title{Classificazione di immagini con reti neurali\\
+  \large Progetto finale di Machine Learning}
+\author{\dafare{nome e cognome}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{Introduzione}
+\dafare{obiettivo del lavoro e domanda a cui risponde}
+
+\section{Dataset}
+\dafare{descrizione del dataset, preparazione dei dati, suddivisione in training, validation e test set}
+
+\section{Modelli}
+\dafare{modelli scelti e motivazione}
+
+L'addestramento consiste nel minimizzare il rischio empirico regolarizzato
+\begin{equation}
+  \min_{w} \; \frac{1}{l} \sum_{i=1}^{l} L\bigl(y^i, f(x^i; w)\bigr) + \lambda \lVert w \rVert^2,
+  \label{eq:rischio}
+\end{equation}
+dove $l$ è il numero di campioni del training set, $L$ è la loss function,
+$f(\cdot\,; w)$ è il modello con parametri $w$ e $\lambda \geq 0$ è il parametro
+di regolarizzazione.
+
+\section{Scelta dei parametri}
+\dafare{parametri considerati, valori provati e procedura di validazione}
+
+\section{Risultati}
+\dafare{tabella di confronto, curve di addestramento, matrice di confusione}
+
+\section{Commenti e conclusioni}
+\dafare{interpretazione dei risultati, limiti, possibili sviluppi}
+
+% Togliere il commento quando ci sono citazioni nel testo:
+% \bibliographystyle{plain}
+% \bibliography{bibliografia}
+
+\end{document}
