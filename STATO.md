@@ -4,7 +4,7 @@ Ultimo aggiornamento: 2026-12-30
 
 ## In sintesi
 
-Ambiente, repository e struttura della relazione pronti. Dataset e modello da confermare: la proposta è InfraredSolarModules (immagini termiche di moduli fotovoltaici), prima come problema binario anomalia sì/no e poi, se resta tempo, a 12 classi; confronto tra regressione logistica, rete multistrato e CNN, in Python con PyTorch.
+Ramo `matlab-infrared`: linguaggio MATLAB e dataset InfraredSolarModules (immagini termiche di moduli fotovoltaici). Problema principale: binario, modulo sano o con anomalia. Estensione: 7 classi bilanciate. Si confrontano regressione logistica, rete multistrato e CNN. Prossimo passo: cross validation. Su `main` linguaggio e dataset restano aperti, per poter tornare indietro.
 
 ## Scadenza
 
@@ -16,7 +16,7 @@ Ambiente, repository e struttura della relazione pronti. Dataset e modello da co
 - [x] Repository git inizializzato e collegato a `origin`
 - [x] `.gitignore` con il materiale del corso escluso
 - [x] `CLAUDE.md` e `STATO.md`
-- [x] Linguaggio scelto: Python
+- [x] Linguaggio e dataset scelti: MATLAB e InfraredSolarModules
 - [x] MiKTeX e LaTeX Workshop installati
 - [x] Struttura della relazione creata, compilazione verificata da terminale e in VS Code
 - [x] InfraredSolarModules scaricato in `Elaborato/dati/` e controllato: 20.000 immagini 24×40 in scala di grigi, nessuna illeggibile o senza etichetta; 22 copie identiche, 6 delle quali con etichette diverse (da gestire prima della suddivisione). Leggere dallo zip, senza estrarlo in OneDrive
@@ -26,10 +26,6 @@ Ambiente, repository e struttura della relazione pronti. Dataset e modello da co
 
 ## Da fare
 
-- [ ] Decidere dataset e linguaggio (proposta: InfraredSolarModules in MATLAB)
-- [ ] Scegliere il dataset
-- [ ] Scegliere il modello
-- [ ] Scegliere le librerie e installare i pacchetti
 - [ ] Preparare i dati e separare il test set
 - [ ] Addestrare il modello e scegliere i parametri con la cross validation
 - [ ] Valutare i risultati sul test set
@@ -42,7 +38,10 @@ Ambiente, repository e struttura della relazione pronti. Dataset e modello da co
 | Data | Decisione | Motivo |
 |---|---|---|
 | 2026-12-28 | Solo i file creati da ora in poi vanno in git | Tenere il materiale del corso fuori dal repository |
-| 2026-12-28 | Linguaggio: Python | Preferenza personale |
+| 2026-12-28 | Linguaggio: Python (superata il 2026-12-30) | Preferenza personale |
 | 2026-12-28 | Ambito: classificazione di immagini (dataset e modello in discussione) | Interesse personale |
 | 2026-12-28 | Relazione in LaTeX, scritta in VS Code | Preferenza personale |
 | 2026-12-28 | Dataset in `Elaborato/dati/`, escluso da git | Tenere tutto nel progetto; si può riscaricare |
+| 2026-12-30 | Linguaggio: MATLAB | È quello usato a lezione; MATLAB Online ha il Deep Learning Toolbox |
+| 2026-12-30 | Dataset: InfraredSolarModules | Applicazione concreta, binario bilanciato, addestramenti brevi, buoni risultati nella prova |
+| 2026-12-30 | Lavoro sul ramo `matlab-infrared` | Poter tornare su `main` se la scelta non funziona |

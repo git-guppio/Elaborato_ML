@@ -31,7 +31,7 @@ K-means è stato trattato, ma è non supervisionato: non soddisfa la traccia.
 
 | Percorso | Contenuto | In git |
 |---|---|---|
-| `Elaborato/codice/` | Codice degli esperimenti; elenco in `README.md` | sì |
+| `Elaborato/codice/` | Codice degli esperimenti in MATLAB; elenco in `README.md` | sì |
 | `Elaborato/codice/docente/` | Codici del docente usati come base di partenza | no |
 | `Elaborato/dati/` | Dataset scaricati (cartella creata al download) | no |
 | `Elaborato/risultati/` | Grafici e tabelle generati dal codice | sì |
@@ -45,7 +45,8 @@ Per cercare un argomento del corso, partire da `Trascrizioni/Markdown/`: le tras
 
 ## Ambiente
 
-- Python 3.13 in `.venv`; su Windows usare `.\.venv\Scripts\python.exe`.
+- MATLAB Online per gli esperimenti (non installato sul PC).
+- Python 3.13 in `.venv`, solo per controlli ausiliari; su Windows usare `.\.venv\Scripts\python.exe`.
 - LaTeX: MiKTeX con `pdflatex` (niente `latexmk`: manca Perl). LaTeX Workshop è configurato in `.vscode/settings.json` e compila al salvataggio. Da terminale: `pdflatex relazione` due volte, dentro `Elaborato/relazione/`.
 - Remoto git: `origin` → https://github.com/git-guppio/Elaborato_ML.git, branch `main`.
 - Il materiale del corso preesistente è escluso da `.gitignore` file per file: non aggiungerlo a git. Se uno di quei file viene rinominato o spostato, aggiornare il percorso nel `.gitignore`.
@@ -53,7 +54,7 @@ Per cercare un argomento del corso, partire da `Trascrizioni/Markdown/`: le tras
 ## Dettagli da definire
 
 - Componenti del gruppo: una persona (per ora)
-- Dataset:
-- Modello:
-- Linguaggio e librerie: Python (librerie da scegliere)
+- Dataset: InfraredSolarModules (ramo `matlab-infrared`)
+- Modello: confronto tra regressione logistica, rete multistrato e CNN
+- Linguaggio e librerie: MATLAB Online con Deep Learning Toolbox. Claude non può eseguire MATLAB: l'utente lancia gli script e riporta i risultati
 - Formato della relazione: LaTeX, compilata in PDF
