@@ -18,6 +18,9 @@ desktop.ini
 # Dataset scaricati
 /Elaborato/dati/
 
+# Codici del docente usati come base di partenza
+/Elaborato/codice/docente/
+
 # File ausiliari LaTeX
 *.aux
 *.bbl

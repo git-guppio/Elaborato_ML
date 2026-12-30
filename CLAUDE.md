@@ -31,7 +31,8 @@ K-means è stato trattato, ma è non supervisionato: non soddisfa la traccia.
 
 | Percorso | Contenuto | In git |
 |---|---|---|
-| `Elaborato/notebook/` | Esperimenti in Python | sì |
+| `Elaborato/codice/` | Codice degli esperimenti; elenco in `README.md` | sì |
+| `Elaborato/codice/docente/` | Codici del docente usati come base di partenza | no |
 | `Elaborato/dati/` | Dataset scaricati (cartella creata al download) | no |
 | `Elaborato/risultati/` | Grafici e tabelle generati dal codice | sì |
 | `Elaborato/relazione/` | Relazione in LaTeX | sì |

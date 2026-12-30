@@ -20,8 +20,8 @@ Ambiente, repository e struttura della relazione pronti. Dataset e modello da co
 - [x] MiKTeX e LaTeX Workshop installati
 - [x] Struttura della relazione creata, compilazione verificata da terminale e in VS Code
 - [x] InfraredSolarModules scaricato in `Elaborato/dati/` e controllato: 20.000 immagini 24×40 in scala di grigi, nessuna illeggibile o senza etichetta; 22 copie identiche, 6 delle quali con etichette diverse (da gestire prima della suddivisione). Leggere dallo zip, senza estrarlo in OneDrive
-- [x] Prova di CIFAR-10 su MATLAB Online (8 core, Deep Learning Toolbox disponibile) con `Elaborato/notebook/test_cifar10.m`, 10 epoche: MLP 0,7 min, accuratezza training 51,26%, test 48,10%; CNN 3,2 min, training 79,74%, test 68,09%
-- [x] Prova di InfraredSolarModules con `Elaborato/notebook/test_infrared.m`, parametri non ottimizzati, accuratezza sul validation set (test set non usato). Binario: logistica 63,4%, MLP 82,1%, CNN 87,5%. 7 classi bilanciate: logistica 34,8%, MLP 54,2%, CNN 60,6% (training 86,8%: overfitting)
+- [x] Prova di CIFAR-10 su MATLAB Online (8 core, Deep Learning Toolbox disponibile) con `Elaborato/codice/test_cifar10.m`, 10 epoche: MLP 0,7 min, accuratezza training 51,26%, test 48,10%; CNN 3,2 min, training 79,74%, test 68,09%
+- [x] Prova di InfraredSolarModules con `Elaborato/codice/test_infrared.m`, parametri non ottimizzati, accuratezza sul validation set (test set non usato). Binario: logistica 63,4%, MLP 82,1%, CNN 87,5%. 7 classi bilanciate: logistica 34,8%, MLP 54,2%, CNN 60,6% (training 86,8%: overfitting)
 - [x] Primo commit e push
 
 ## Da fare
@@ -34,6 +34,7 @@ Ambiente, repository e struttura della relazione pronti. Dataset e modello da co
 - [ ] Addestrare il modello e scegliere i parametri con la cross validation
 - [ ] Valutare i risultati sul test set
 - [ ] Scrivere la relazione (ora contiene solo segnaposto)
+- [ ] Citare nella relazione i codici del docente usati come base (vedi `Elaborato/codice/README.md`)
 - [ ] Inviare la relazione al docente
 
 ## Decisioni
